@@ -1,4 +1,4 @@
-This Privacy Policy explains our policy regarding the collection and use of your information. As we update and expand our products, this policy may change, so please refer back to it periodically.
+This Privacy Policy explains our policy regarding the collection and use of your information by using the "Kodi Passion" application. As we update and expand our products, this policy may change, so please refer back to it periodically.
 
 By accessing "Kodi Passion", you consent to our information practices.
 

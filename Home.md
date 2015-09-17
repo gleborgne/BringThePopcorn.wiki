@@ -1,3 +1,3 @@
-Welcome to the KodiPassion wiki!
+Welcome to the "Bring the popcorn" wiki!
 
 
